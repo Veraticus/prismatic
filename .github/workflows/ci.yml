@@ -109,7 +109,7 @@ jobs:
         GOOS=${{ matrix.os }} GOARCH=${{ matrix.arch }} go build -o prismatic-${{ matrix.os }}-${{ matrix.arch }} ./cmd/prismatic
 
     - name: Upload artifacts
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v6
       with:
         name: prismatic-${{ matrix.os }}-${{ matrix.arch }}
         path: prismatic-${{ matrix.os }}-${{ matrix.arch }}
